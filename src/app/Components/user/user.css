@@ -1,0 +1,48 @@
+div{
+  border-radius: 6px;
+  -webkit-border-radius: 6px;
+  -moz-border-radius: 6px;
+  -ms-border-radius: 6px;
+  -o-border-radius: 6px;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+button{
+    display: flex;
+    align-items: center;
+    text-align: left;
+    width: 100%;
+    min-width: 10rem;
+    font: inherit;
+    border: none;
+    cursor: pointer;
+    background-color: #523f65;
+    color: #c3b3d1;
+    padding: 0.35rem 0.5rem;
+    transition:0.3s  all;
+    -webkit-transition:0.3s  all;
+    -moz-transition:0.3s  all;
+    -ms-transition:0.3s  all;
+    -o-transition:0.3s  all;
+    gap: 0.5rem;
+}
+
+button:hover,
+button:active,.active{
+background-color: #9965dd;
+  color: #311150;
+}
+
+img{
+    width: 2rem;
+    border-radius: 50%;
+    object-fit: contain;
+    object-position: center;
+    box-shadow: 0 1px 6px rgba(0, 0, 0, 0.3);
+  }
+span{
+  margin: 0;
+  padding: 0;
+    font-weight: 500;
+    font-size: 0.8rem;
+  }
